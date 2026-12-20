@@ -41,7 +41,7 @@ pip install pandas
 python step1_load_clean.py
 python step2_sql_analysis.py
 ```
-Then open `olist_dashboard.pbix` in Power BI Desktop. The file is connected to `orders_clean.csv`, created by step 1, so you may need to update the file path under Transform data.
+Then load `orders_clean.csv` (created by step 1) into Power BI Desktop and create the DAX measures: Delivered Orders, Revenue, Late Rate and Avg Review. The Power BI file itself is not included because of its size.
 
 ## Tools
 Python (pandas), SQL (SQLite), Power BI, DAX
