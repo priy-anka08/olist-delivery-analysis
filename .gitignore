@@ -1,0 +1,6 @@
+data/
+olist.db
+orders_clean.csv
+order_items_clean.csv
+
+olist_dashboard.pbix
